@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#180c24" />
+    <title>Saniya · 21 — Happy Birthday, Sahibaa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <!-- Fixed midnight-to-sunrise backdrop -->
+    <div class="sky-bg" aria-hidden="true"></div>
+
+    <!-- Floating music pill (appears once she opens the gift) -->
+    <div class="music-bar hidden" id="music-bar">
+      <span class="music-dot" aria-hidden="true"></span>
+      <span class="music-label" id="music-label">Playing</span>
+      <button type="button" class="music-btn" id="music-toggle-btn" aria-label="Pause or play song">
+        Pause
+      </button>
+    </div>
+
+    <!-- Section 1: Countdown Overlay -->
+    <div id="sec-countdown" class="hidden"></div>
+
+    <!-- Main scrollable experience -->
+    <main id="app-main" class="page hidden">
+      <section id="sec-gift" class="section"></section>
+      <section id="sec-cake" class="section"></section>
+      <section id="sec-slideshow" class="section"></section>
+      <section id="sec-gallery" class="section"></section>
+      <section id="sec-games" class="section"></section>
+      <section id="sec-letter" class="section"></section>
+      <section id="sec-finale" class="section"></section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

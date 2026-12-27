@@ -1,0 +1,11 @@
+node_modules
+dist
+assets/photos/*
+!assets/photos/.gitkeep
+assets/song/*
+!assets/song/.gitkeep
+public/generated
+.DS_Store
+*.log
+
+.vercel
